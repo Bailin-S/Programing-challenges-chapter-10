@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+
+int numCharacters(const char* str) {
+int count = 0;
+while (str[count] != '\0') {
+count++;
+}
+return count;
+}
+int main() {
+char sentenceInput[100];
+cout << "Enter a sentence: ";
+cin.getline(sentenceInput, 100);
+int length = numCharacters(sentenceInput);
+cout << "The sentinence is " << length << " letters long" << endl;
+return 0;
+}
